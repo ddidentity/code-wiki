@@ -406,7 +406,7 @@ Document cross-cutting concerns (links relative to `docs/cross-cuttings.md`):
 - **RAI footer:** every generated doc must end with:
   ```
   ---
-  <small>Generated with GitHub Copilot as directed by {USER_NAME_PLACEHOLDER}</small>
+  <small>Generated with an AI coding agent as directed by {USER_NAME_PLACEHOLDER}</small>
   ```
 
 ---

@@ -1,4 +1,4 @@
-# Cursor documentation tooling (simplified)
+# Code wiki — AI documentation toolkit
 
 Portable toolkit that generates documentation from your codebase and keeps it in sync as code changes. It builds a structured wiki under `docs/`—features, data models, messaging, cross-cutting concerns—so the same knowledge base grounds AI during analysis, design, and new feature work, not just one-off doc generation.
 
@@ -45,13 +45,15 @@ Diffs `base_commit..HEAD`, maps changes to pages via `sources[]`, updates affect
 
 ## Consumption
 
-Copy or symlink into a consuming repo's `.cursor/`:
+Copy or symlink into your repo wherever your AI IDE reads agent configuration:
 
-| ai-documentation-simplified path | Consuming repo path |
-|-----------------------------------|---------------------|
-| `commands/` | `.cursor/commands/` |
-| `skills/` | `.cursor/skills/` |
-| `AGENTS.md` | `.cursor/AGENTS.md` |
+| code-wiki path | Role |
+|----------------|------|
+| `commands/` | Slash commands or agent workflows |
+| `skills/` | Reusable agent skills |
+| `AGENTS.md` | Schema and governance (some IDEs use `CLAUDE.md` or another project-instructions file instead) |
+
+Install paths vary by tool—for example, Cursor uses `.cursor/commands/` and `.cursor/skills/`; Claude Code and GitHub Copilot use their own conventions. Check your IDE's docs for where to place commands, skills, and project-level agent instructions.
 
 ---
 
@@ -59,5 +61,5 @@ Copy or symlink into a consuming repo's `.cursor/`:
 
 | Path | Purpose |
 |------|---------|
-| [AGENTS.md](AGENTS.md) | Governance: wiki layout, page format, all operations (ingest/doc-resync/query/add-page), log format, Cursor rule trigger |
+| [AGENTS.md](AGENTS.md) | Governance: wiki layout, page format, all operations (ingest/doc-resync/query/add-page), log format, agent instruction trigger |
 | [Karpathy — LLM Wiki](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f) | Original idea file: persistent LLM-maintained wiki, ingest/query/lint operations, `index.md` + `log.md` |

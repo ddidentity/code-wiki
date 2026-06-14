@@ -13,7 +13,7 @@ This performs exhaustive file-by-file analysis and writes all content pages unde
 
 ## Step 2 — Ingest (wiki)
 
-Follow [`.cursor/AGENTS.md`](../AGENTS.md) **Ingest**:
+Follow [`AGENTS.md`](../AGENTS.md) **Ingest**:
 
 1. Read every page under `docs/` **except** `index.md`, `log.md`, and `glossary.md`.
 2. Update or create **`docs/index.md`**, **`docs/glossary.md`**, and **`docs/log.md`** (summaries, terms, append-only log entry).

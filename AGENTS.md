@@ -44,7 +44,7 @@ docs/
 └── frontend/         ← frontend analysis if applicable (category: reference)
 ```
 
-`.cursor/AGENTS.md` — governance (this file; only copy outside `docs/`)
+`AGENTS.md` — governance schema (this file; only copy outside `docs/` — install location depends on your AI IDE)
 
 ## Page Format
 
@@ -100,7 +100,7 @@ Running the ingest command is approval — no extra confirmation needed.
 
 ### Doc-resync
 
-**Trigger:** `/doc-resync`. Full procedure: [`@skills/doc-resync/SKILL.md`](.cursor/skills/doc-resync/SKILL.md). For first-time docs or >50% of pages affected, use `/generate-documentation-from-code` instead. `lint` is deprecated — use doc-resync.
+**Trigger:** `/doc-resync`. Full procedure: [`@skills/doc-resync/SKILL.md`](skills/doc-resync/SKILL.md). For first-time docs or >50% of pages affected, use `/generate-documentation-from-code` instead. `lint` is deprecated — use doc-resync.
 
 **Phase A — Scope:** scan `docs/log.md` bottom-to-top for the first `generate` or `doc-resync` entry with a `Commit:` line immediately below the heading → `base_commit`. Run `git rev-parse HEAD` → `head_commit`. If equal: skip to Phase D. Else: `git diff --name-only base_commit..head_commit` + `git log --oneline base_commit..head_commit`.
 
